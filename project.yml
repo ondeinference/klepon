@@ -327,7 +327,7 @@ targets:
         ENABLE_USER_SCRIPT_SANDBOXING: NO
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIconMac
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
-        INFOPLIST_KEY_NSHumanReadableCopyright: "Copyright © 2026 Splitfire AB (Onde Inference)"
+        INFOPLIST_KEY_NSHumanReadableCopyright: "Copyright © 2026 Seto Elkahfi (Onde Inference)"
         "EXCLUDED_ARCHS[sdk=macosx*]": x86_64
       configs:
         Debug:
